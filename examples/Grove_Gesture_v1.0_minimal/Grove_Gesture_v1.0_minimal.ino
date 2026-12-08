@@ -11,12 +11,18 @@ void setup()
 
 void loop()
 {
- uint8_t data = 0;  // Read Bank_0_Reg_0x43/0x44 for gesture result.
+ // Read Bank_0_Reg_0x43/0x44 for gesture result.
+ uint8_t data = 0;
 
- paj7620ReadReg(0x43, 1, &data);  // When different gestures be detected, the variable 'data' will be set to different values by paj7620ReadReg(0x43, 1, &data).
+ // When different gestures be detected, the variable 'data' will be set to different values by paj7620ReadReg(0x43, 1, &data).
+ paj7620ReadReg(0x43, 1, &data);
 
- if (data == GES_UP_FLAG)      // When up gesture be detected,the variable 'data' will be set to GES_UP_FLAG.
-  digitalWrite(4, HIGH);      // turn the LED on (HIGH is the voltage level)
- if (data == GES_DOWN_FLAG)      // When down gesture be detected,the variable 'data' will be set to GES_DOWN_FLAG.
-        digitalWrite(4, LOW);       // turn the LED off by making the voltage LOW
+ // When up gesture be detected,the variable 'data' will be set to GES_UP_FLAG.
+ if (data == GES_UP_FLAG)
+  // turn the LED on (HIGH is the voltage level)
+  digitalWrite(4, HIGH);
+ // When down gesture be detected,the variable 'data' will be set to GES_DOWN_FLAG.
+ if (data == GES_DOWN_FLAG)
+        // turn the LED off by making the voltage LOW
+        digitalWrite(4, LOW);
 }
