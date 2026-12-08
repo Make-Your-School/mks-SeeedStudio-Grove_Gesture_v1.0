@@ -1,7 +1,6 @@
+// minimal Beispiel für den Gesten Sensor.
+// für eine Anleitung schaue in die readme.md Datei.
 
-/*
-The following simple demo will show you a very easy application: When you move up, the red led will be turned on, otherwise the red led will be turned off.
-*/
 #include <Wire.h>
 #include "paj7620.h"
 
