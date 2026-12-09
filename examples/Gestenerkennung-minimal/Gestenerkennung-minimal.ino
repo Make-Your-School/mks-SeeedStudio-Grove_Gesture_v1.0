@@ -17,7 +17,7 @@ void setup() {
         1;
     }
     delay(500);
-    Serial.println("Grove_Gesture_v1.0_minimal.ino");
+    Serial.println("Gestenerkennung-minimal.ino");
 
     // die LED ist ein Ausgang
     pinMode(ledPin, OUTPUT);
