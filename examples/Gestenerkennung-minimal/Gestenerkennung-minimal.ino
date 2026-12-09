@@ -1,5 +1,6 @@
 // minimal Beispiel für den Gesten Sensor.
 // für eine Anleitung schaue in die readme.md Datei.
+// Bauteil: mks-SeeedStudio-Grove_Gesture_v1.0
 
 #include <Wire.h>
 #include "paj7620.h"
